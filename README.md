@@ -39,3 +39,7 @@ Proprietary software. Vibe coded by Gemini CLI.
 
 ---
 **[github.com/GhostInTheBus/hotspot-unlock](https://github.com/GhostInTheBus/hotspot-unlock)**
+
+## Support
+
+If you like this, you can [buy me a coffee](https://buymeacoffee.com/ghostinthebus).
